@@ -87,8 +87,12 @@ local function on_text_input_cursor(dv, idx, text, mapping)
   -- skip inserting closing text if already there,
   -- instead just move the cursor to the right of the chr
   if text == chr and is_closer(chr) then
-    dv.doc:move_to_cursor(idx, 1)
-    return true
+    if config.plugins.autoinsert.skip_inserting_closing_text then
+      dv.doc:move_to_cursor(idx, 1)
+      return true
+    else
+      return false
+    end
   end
 
   -- don't insert closing quote if we have a non-even number on this line
