@@ -16,6 +16,16 @@ config.plugins.autoinsert = common.merge({
     ['"'] = '"',
     ["'"] = "'",
     ["`"] = "`",
+  },
+  delete_matching_pair = true,
+  config_spec = {
+    name = "Autoinsert",
+    {
+      label = "Delete Matching Pair",
+      description = "Delete the closing character along with the opening one.",
+      path = "delete_matching_pair",
+      type = "toggle",
+      default = true,
   }
 }, config.plugins.autoinsert)
 
@@ -119,6 +129,8 @@ end
 -- @param doc DocView.doc
 -- @param idx number
 local function delete_matching_pair(doc, idx)
+  if not config.plugins.autoinsert.delete_matching_pair then return end
+
   local l1, c1, l2, c2 = doc:get_selection_idx(idx, true)
 
   -- skip backspace if at the beginning of the line
