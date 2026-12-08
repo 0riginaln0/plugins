@@ -18,6 +18,7 @@ config.plugins.autoinsert = common.merge({
     ["`"] = "`",
   },
   delete_matching_pair = true,
+  skip_inserting_closing_text = true,
   config_spec = {
     name = "Autoinsert",
     {
@@ -26,7 +27,15 @@ config.plugins.autoinsert = common.merge({
       path = "delete_matching_pair",
       type = "toggle",
       default = true,
-  }
+    },
+    {
+      label = "Skip Closing Character Insertion",
+      description = "Step over an existing closing character instead of inserting it.",
+      path = "skip_inserting_closing_text",
+      type ="toggle",
+      default = true,
+    },
+  },
 }, config.plugins.autoinsert)
 
 
