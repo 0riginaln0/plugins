@@ -127,6 +127,7 @@
         "language_elm": {},
         "language_env": {},
         "language_erb": {},
+        "language_erlang": {},
         "language_fe": {},
         "language_fennel": {},
         "language_fortran": {},
@@ -210,7 +211,7 @@
       "id": "meta_languages",
       "mod_version": "3",
       "type": "meta",
-      "version": "0.1.22"
+      "version": "0.1.23"
     },
     {
       "description": "Align multiple carets and selections *([clip](https://user-images.githubusercontent.com/2798487/165631951-532f8d24-d596-4dd0-9d21-ff53c71ed32f.mp4))*",
@@ -222,10 +223,18 @@
     {
       "description": "AI-assisted coding with provider adapters, project context, guarded tools, and editor-native chat UI.",
       "id": "assistant",
-      "mod_version": "3.11.0",
+      "mod_version": "3.15.0",
       "name": "Assistant",
-      "remote": "https://github.com/pragtical/assistant:7cf5df444936eaf72d572974b0b8491b75865c92",
-      "version": "0.1.6"
+      "remote": "https://github.com/pragtical/assistant:90022e87bdddacf664d5c7b65cf9ced1752e6717",
+      "version": "0.2.1"
+    },
+    {
+      "description": "Audio spectrum overlay and classic visualizer effects for built-in audio API.",
+      "id": "audiovisu",
+      "mod_version": "3.12.5",
+      "name": "Editor Audio Visualizer",
+      "path": "plugins/audiovisu.lua",
+      "version": "0.1.1"
     },
     {
       "description": "Automatically inserts closing brackets and quotes. Also allows selected text to be wrapped with brackets or quotes.",
@@ -253,7 +262,7 @@
       "id": "autowrap",
       "mod_version": "3",
       "path": "plugins/autowrap.lua",
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Theme manager with base16 color schemes for Lite XL.",
@@ -267,21 +276,14 @@
       "id": "bigclock",
       "mod_version": "3",
       "path": "plugins/bigclock.lua",
-      "version": "0.1"
-    },
-    {
-      "description": "Integrates the [black](https://github.com/psf/black) Python formatter with lite",
-      "id": "black",
-      "mod_version": "3",
-      "remote": "https://git.sr.ht/~tmpod/black-lite:2a1ab1b703f954edb39efb73e72b44c0d18b30a2",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Underlines matching pair for bracket under the caret *([screenshot](https://user-images.githubusercontent.com/3920290/80132745-0c863f00-8594-11ea-8875-c455c6fd7eae.png))*",
       "id": "bracketmatch",
       "mod_version": "3.1",
       "path": "plugins/bracketmatch.lua",
-      "version": "0.3"
+      "version": "0.4"
     },
     {
       "description": "Buffers and not tabs for Lite XL",
@@ -292,18 +294,18 @@
       "version": "0.1.1"
     },
     {
-      "description": "Provides a build system, messages window, and easily clickable errors. Supports an internal build system, and `make`. *([screenshot](https://raw.githubusercontent.com/adamharrison/lite-xl-ide/main/screenshots/build.png))*",
+      "description": "Build targets, compiler diagnostics and program output. Supports Make, CMake, Meson, Gradle, shell scripts and an internal C/C++ backend. *([screenshot](https://raw.githubusercontent.com/pragtical/ide/master/screenshots/build.png))*",
       "id": "build",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:6edabe0f6e14cdc627a696f0d91f523290005ed0",
-      "version": "0.2"
+      "mod_version": "3.15.0",
+      "remote": "https://github.com/pragtical/ide.git:299e914e979b14b5eba144c5278c90de7425140e",
+      "version": "0.4.0"
     },
     {
       "description": "Centers document's content on the screen and adds zen mode support *([screenshot](https://user-images.githubusercontent.com/3920290/82127896-bf6e4500-97ae-11ea-97fc-ba9a552bc9a4.png))*",
       "id": "centerdoc",
       "mod_version": "3",
       "path": "plugins/centerdoc.lua",
-      "version": "0.2.8"
+      "version": "0.2.9"
     },
     {
       "description": "Hides the treeview at start if no arguments passed to the executable are directories. Compatible with lite.",
@@ -324,7 +326,7 @@
       "id": "colorpicker",
       "mod_version": "3",
       "path": "plugins/colorpicker.lua",
-      "version": "0.2.5"
+      "version": "0.2.6"
     },
     {
       "description": "Underlays color values (eg. `#ff00ff`, `rgb(255, 0, 255)` or hsl(300, 100%, 50%)) with their resultant color. *([screenshot](https://user-images.githubusercontent.com/3920290/80743752-731bd780-8b15-11ea-97d3-847db927c5dc.png))*",
@@ -352,7 +354,7 @@
       "id": "custom_caret",
       "mod_version": "3.1",
       "path": "plugins/custom_caret.lua",
-      "version": "0.4"
+      "version": "0.4.2"
     },
     {
       "description": "Insert date-, time- and date-time-stamps",
@@ -391,6 +393,13 @@
       "version": "0.1"
     },
     {
+      "description": "Freeze the first row of file",
+      "id": "freeze_row",
+      "mod_version": "3.11",
+      "path": "plugins/freeze_row.lua",
+      "version": "0.1.0"
+    },
+    {
       "description": "Play as frontra against an army of bots at the end of civilization.",
       "id": "frontra",
       "mod_version": "3",
@@ -401,18 +410,11 @@
       "version": "0.1"
     },
     {
-      "description": "Debug Lite-XL's Lua VM interactively, if you're running it from a terminal. Warning: Will significantly slow down Lite-XL if installed.",
-      "id": "lite-debugger",
-      "mod_version": "3",
-      "path": "plugins/lite-debugger.lua",
-      "version": "0.1.1"
-    },
-    {
-      "description": "Provides a debugger integration, with pluggable backends. Currently supports only gdb. *([screenshot](https://raw.githubusercontent.com/adamharrison/lite-xl-ide/main/screenshots/debugger.png))*",
+      "description": "Debugger integration with GDB MI and DAP backends, source breakpoints, stack navigation and watch expressions. *([screenshot](https://raw.githubusercontent.com/pragtical/ide/master/screenshots/debugger.png))*",
       "id": "debugger",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:6edabe0f6e14cdc627a696f0d91f523290005ed0",
-      "version": "0.2"
+      "mod_version": "3.15.0",
+      "remote": "https://github.com/pragtical/ide.git:299e914e979b14b5eba144c5278c90de7425140e",
+      "version": "0.4.0"
     },
     {
       "description": "Adds the current workspace and file to your Discord rich presence. Linux-only.",
@@ -460,6 +462,29 @@
       "version": "0.6"
     },
     {
+      "description": "A go-to definition / search plugin",
+      "id": "_find",
+      "mod_version": "3",
+      "name": "_find",
+      "remote": "https://github.com/0riginaln0/_find:cc8601906976089d13884b5ad563c19a9f97179d",
+      "version": "0.2.0"
+    },
+    {
+      "description": "Jump between symbols in the current document",
+      "id": "elevator",
+      "mod_version": "3",
+      "name": "Elevator",
+      "remote": "https://github.com/0riginaln0/elevator:b26ee75e5ac2c668059e9947b563de92053f8b05",
+      "version": "0.1.1"
+    },
+    {
+      "description": "Quickly insert emoji via text description",
+      "id": "emoji",
+      "mod_version": "3",
+      "path": "plugins/emoji",
+      "version": "2.0.0"
+    },
+    {
       "description": "Make sure the file ends with one blank line.",
       "id": "eofnewline",
       "mod_version": "3",
@@ -471,7 +496,7 @@
       "id": "ephemeral_tabs",
       "mod_version": "3",
       "path": "plugins/ephemeral_tabs.lua",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Graphs y=x equations.",
@@ -554,15 +579,30 @@
       "description": "Code formatter for various languages",
       "id": "formatter",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/formatter:28056e06d85684fc3f428996d2c93b3337f38d0c",
-      "version": "0.7.0"
+      "remote": "https://github.com/pragtical/formatter:561cb7437b4bfda09b4d39edd29207dfdd594445",
+      "version": "0.9.0"
+    },
+    {
+      "description": "Show random quote via fortune in status bar",
+      "id": "fortune",
+      "mod_version": "3",
+      "path": "plugins/fortune.lua",
+      "version": "1.1.3"
+    },
+    {
+      "description": "Freedoom in an editor tab, with in-process Woof and Odamex engines, LuaJIT FFI and Pragtical audio.",
+      "id": "freedoom",
+      "mod_version": "3.14.0",
+      "name": "Freedoom for Pragtical",
+      "remote": "https://github.com/pragtical/freedoom.git:ea7df6bb6a8a095b8e015a3efc62db85ba718bdb",
+      "version": "0.1.0"
     },
     {
       "description": "Generates Pragtical API reference markdown files for Pragtical's website using LuaLS.",
       "id": "gendocs",
       "mod_version": "3",
       "path": "plugins/gendocs.lua",
-      "version": "0.2.4"
+      "version": "0.2.6"
     },
     {
       "description": "Opens a preview of the current markdown file in a browser window *([screenshot](https://user-images.githubusercontent.com/3920290/82754898-f7394600-9dc7-11ea-8278-2305363ed372.png))* Note: the page content is generated by sending the markdown file to Github's markdown rendering [API](https://docs.github.com/en/rest/markdown?apiVersion=2022-11-28). Requires a [GitHub token](https://docs.github.com/en/rest/markdown/markdown?apiVersion=2022-11-28#render-a-markdown-document-in-raw-mode) being provided",
@@ -570,6 +610,14 @@
       "mod_version": "3",
       "path": "plugins/ghmarkdown.lua",
       "version": "0.3.1"
+    },
+    {
+      "description": "Terminal tabs and drawer for Pragtical, using libghostty-vt through LuaJIT FFI.",
+      "id": "ghostty",
+      "mod_version": "3",
+      "name": "Ghostty Terminal",
+      "remote": "https://github.com/pragtical/ghostty.git:bc479567eeb3dd0c9607e7e7699debb331591f1f",
+      "version": "0.4.0"
     },
     {
       "description": "Shows \"git blame\" information of a line *([screenshot](https://raw.githubusercontent.com/juliardi/lite-xl-gitblame/main/screenshot_1.png))*",
@@ -597,7 +645,7 @@
       "id": "gitstatus",
       "mod_version": "3.1",
       "path": "plugins/gitstatus.lua",
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "description": "Auto-formats the current go file, adds the missing imports and the missing return cases",
@@ -610,83 +658,68 @@
       "description": "Official Go builds.",
       "id": "golang",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "type": "library",
-      "version": "1.24.5"
-    },
-    {
-      "description": "Graphical filepicker using zenity or kdialog.",
-      "id": "gui_filepicker",
-      "mod_version": "3.1",
-      "path": "plugins/gui_filepicker.lua",
-      "version": "1.0"
+      "version": "1.27.3"
     },
     {
       "description": "Draw configurable background colors in the editor gutter.",
       "id": "guttercolor",
       "mod_version": "3",
       "path": "plugins/guttercolor.lua",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Official Haxe builds.",
       "id": "haxe",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "type": "library",
       "version": "4.3.7"
-    },
-    {
-      "description": "Dark (or even Mica!) title bar for Lite XL",
-      "id": "immersive-title",
-      "mod_version": "3",
-      "remote": "https://github.com/takase1121/lite-xl-immersive-title:cf3a8029ac7154ea53ac819a95d44a6ff102f051",
-      "version": "0.1"
     },
     {
       "description": "Convert between tabs and spaces indentation",
       "id": "indent_convert",
       "mod_version": "3",
       "path": "plugins/indent_convert.lua",
-      "version": "0.1"
+      "version": "0.1.1"
+    },
+    {
+      "description": "Show indentation in rainbow colors to make them more readable",
+      "id": "indent_rainbow",
+      "mod_version": "3.11",
+      "path": "plugins/indent_rainbow.lua",
+      "version": "1.1.0"
     },
     {
       "description": "Adds indent guides *([screenshot](https://user-images.githubusercontent.com/3920290/79640716-f9860000-818a-11ea-9c3b-26d10dd0e0c0.png))*",
       "id": "indentguide",
       "mod_version": "3.11",
       "path": "plugins/indentguide.lua",
-      "version": "0.5.1"
+      "version": "0.6.0"
     },
     {
       "description": "Generates input latency stats by measuring time taken from key press to rendering.",
       "id": "input_latency",
       "mod_version": "3",
       "path": "plugins/input_latency.lua",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
-      "description": "Production and Early-Access OpenJDK Builds, from Oracle.",
+      "description": "Eclipse Temurin OpenJDK builds.",
       "id": "jdk",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "type": "library",
-      "version": "24.0.2"
+      "version": "25.0.5"
     },
     {
-      "description": "rxi JSON library with error handling and other modifications.",
-      "id": "jsonmod",
-      "mod_version": "3",
-      "path": "plugins/jsonmod.lua",
-      "type": "library",
-      "version": "1.0"
-    },
-    {
-      "description": "Simple *key HUD* for Lite XL",
+      "description": "Simple *key HUD* display.",
       "id": "keyhud",
       "mod_version": "3",
-      "remote": "https://codeberg.org/Mandarancio/keyhud:77c95fed9756b0b20a78ca0f61f20b593787bf20",
+      "path": "plugins/keyhud.lua",
       "type": "plugin",
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     {
       "description": "Exports the keymap to a JSON file.",
@@ -696,17 +729,6 @@
       "version": "0.1.1"
     },
     {
-      "dependencies": {
-        "console": {}
-      },
-      "description": "Adds [Kinc](https://github.com/Kode/Kinc) Project generation with basic build commands(depends on [`console`](https://github.com/franko/console))",
-      "id": "kinc-projects",
-      "mod_version": "3",
-      "name": "Kinc Projects",
-      "remote": "https://github.com/Kode-Community/kinc_plugin:309fe4193a09cf739ed0a058b1a6966a463a1dbd",
-      "version": "0.1"
-    },
-    {
       "description": "Syntax for the [Angelscript](https://www.angelcode.com/angelscript/) programming language",
       "id": "language_angelscript",
       "mod_version": "3",
@@ -714,7 +736,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for Intel x86 assembly",
@@ -724,7 +746,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for RISC-V assembly",
@@ -734,7 +756,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [AutoHotkey](https://www.autohotkey.com)(v1) programming language",
@@ -744,7 +766,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Awk](https://en.wikipedia.org/wiki/AWK)(v1) programming language",
@@ -754,7 +776,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for Windows [Batch Files](https://en.wikipedia.org/wiki/Batch_file)",
@@ -764,7 +786,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [Bend](https://higherorderco.com/) programming language files.",
@@ -774,7 +796,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [BibTex](https://en.wikipedia.org/wiki/BibTeX) files",
@@ -784,7 +806,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [Blade](https://github.com/blade-lang/blade/) files",
@@ -794,7 +816,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Blueprint](https://jwestman.pages.gitlab.gnome.org/blueprint-compiler/) markup language",
@@ -804,7 +826,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck) programming language",
@@ -814,7 +836,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Buzz](https://buzz-lang.dev/) programming language.",
@@ -824,7 +846,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [C3](https://c3-lang.org/) programming language",
@@ -834,7 +856,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.5"
     },
     {
       "description": "Syntax for the modifications to [fe](https://github.com/rxi/fe/) used in [cel7](https://rxi.itch.io/cel7)",
@@ -854,7 +876,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.3.1"
+      "version": "0.3.2"
     },
     {
       "description": "Syntax for the [Carbon programming language](https://github.com/carbon-language/carbon-lang).",
@@ -864,7 +886,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.3"
+      "version": "0.4"
     },
     {
       "description": "Syntax for the [Clojure](https://clojure.org/) programming language",
@@ -874,7 +896,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.3"
+      "version": "0.5"
     },
     {
       "description": "Syntax for the CMake build system language",
@@ -884,7 +906,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [Containerfile](https://github.com/containers/common/blob/main/docs/Containerfile.5.md)/[Dockerfile](https://docs.docker.com/engine/reference/builder/)",
@@ -914,7 +936,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [CUE](http://cuelang.org) definition and validation programming language",
@@ -924,7 +946,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [D](https://dlang.org/) programming language",
@@ -934,7 +956,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [Dart](https://dart.dev/) programming languiage",
@@ -944,7 +966,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for diff and patch files",
@@ -974,7 +996,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [EJS](https://ejs.co/) javascript template engine",
@@ -984,7 +1006,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Elixir](https://elixir-lang.org) programming language",
@@ -994,7 +1016,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.4"
     },
     {
       "description": "Syntax for the [Elm](https://elm-lang.org) programming language",
@@ -1004,7 +1026,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [env](https://hexdocs.pm/dotenvy/dotenv-file-format.html) (dotenv) files",
@@ -1014,13 +1036,23 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [ERB](https://github.com/ruby/erb) programming language. Also known as eRuby or Embedded Ruby.",
       "id": "language_erb",
       "mod_version": "3",
       "path": "plugins/language_erb.lua",
+      "tags": [
+        "language"
+      ],
+      "version": "0.2"
+    },
+    {
+      "description": "Syntax for the [Erlang](https://www.erlang.org/) programming language",
+      "id": "language_erlang",
+      "mod_version": "3",
+      "path": "plugins/language_erlang.lua",
       "tags": [
         "language"
       ],
@@ -1044,7 +1076,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [fortran](https://fortran-lang.org/) programming language",
@@ -1054,7 +1086,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [fstab](https://en.wikipedia.org/wiki/Fstab) config files",
@@ -1064,7 +1096,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [GABC](https://gregorio-project.github.io/gabc) music typesetting language",
@@ -1084,7 +1116,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [GLSL](https://www.khronos.org/registry/OpenGL/specs/gl/) programming language",
@@ -1094,7 +1126,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Gemtext](https://gemini.circumlunar.space/docs/gemtext.gmi) markup language",
@@ -1104,7 +1136,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Go](https://golang.org/) programming language",
@@ -1114,7 +1146,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [GraphQL](https://graphql.org/) query language, and server-side runtime for executing queries using a type system.",
@@ -1124,7 +1156,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [Gravity](https://marcobambini.github.io/gravity/) programming language.",
@@ -1134,7 +1166,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Groovy](https://en.wikipedia.org/wiki/Apache_Groovy) programming language",
@@ -1144,7 +1176,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "description": "Syntax for the [Hare](https://harelang.org) programming language",
@@ -1154,7 +1186,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Haxe](https://haxe.org) programming language",
@@ -1164,7 +1196,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [HLSL](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl) programming language",
@@ -1174,7 +1206,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Haskell](https://www.haskell.org/) programming language",
@@ -1184,7 +1216,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [.htaccess](https://httpd.apache.org/docs/2.4/howto/htaccess.html) files.",
@@ -1194,7 +1226,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [.gitignore](https://git-scm.com/docs/gitignore), [.dockerignore](https://docs.docker.com/engine/reference/builder/#dockerignore-file) and some other `.*ignore` files",
@@ -1204,7 +1236,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.2"
+      "version": "0.1.3"
     },
     {
       "description": "Syntax for [ini](https://en.wikipedia.org/wiki/INI_file) files",
@@ -1214,7 +1246,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.3"
+      "version": "0.1.4"
     },
     {
       "description": "Syntax for [Inno Setup Script](https://jrsoftware.org/ishelp/) files",
@@ -1227,6 +1259,17 @@
       "version": "0.1"
     },
     {
+      "checksum": "ca2397a39097df66a8ca38a418b356b2638f95d09536425b51cbd47a76a80fd3",
+      "description": "Syntax for the [Janet](https://janet-lang.org/) programming language",
+      "id": "language_janet",
+      "mod_version": "3",
+      "tags": [
+        "language"
+      ],
+      "url": "https://codeberg.org/imo/lite-xl-language-janet/raw/branch/main/plugins/language_janet.lua",
+      "version": "0.0.1"
+    },
+    {
       "description": "Syntax for the [Java](https://en.wikipedia.org/wiki/Java_\\(programming_language\\)) programming language",
       "id": "language_java",
       "mod_version": "3",
@@ -1234,7 +1277,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.3"
+      "version": "0.1.4"
     },
     {
       "description": "Syntax for the [jiyu](https://github.com/machinamentum/jiyu) programming language",
@@ -1244,7 +1287,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [JSX](https://reactjs.org/docs/introducing-jsx.html) language for the React framework in JavaScript",
@@ -1254,7 +1297,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [JSON](https://www.json.org/json-en.html) language",
@@ -1264,7 +1307,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Syntax for the [Julia](https://julialang.org/) programming language",
@@ -1274,7 +1317,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [KDL](https://kdl.dev) document language",
@@ -1284,7 +1327,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Kotlin](https://kotlinlang.org/docs/home.html) programming language",
@@ -1294,7 +1337,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "checksum": "08a9f8635b09a98cec9dfca8bb65f24fd7b6585c7e8308773e7ddff9a3e5a60f",
@@ -1315,7 +1358,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [Liquid](https://shopify.github.io/liquid/) templating language",
@@ -1325,7 +1368,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [Lobster](https://strlen.com/lobster/) programming language",
@@ -1335,7 +1378,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [Lox](http://craftinginterpreters.com/the-lox-language.html) programming language, featured in the book '[Crafting Interpreters](http://craftinginterpreters.com/)'.",
@@ -1345,7 +1388,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the Make build system language",
@@ -1355,7 +1398,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [MARTe2](https://vcis.f4e.europa.eu/marte2-docs/master/html/index.html) configuration language",
@@ -1375,7 +1418,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "description": "Syntax for the [MiniScript](https://miniscript.org) programming language",
@@ -1385,7 +1428,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [MoonScript](https://moonscript.org) scripting language",
@@ -1395,7 +1438,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [Nelua](http://nelua.io/) programming",
@@ -1405,7 +1448,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Syntax for [Nginx](https://www.nginx.com/) config files",
@@ -1415,7 +1458,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Syntax for the [Nim](https://nim-lang.org) programming language",
@@ -1425,7 +1468,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [Nix](https://nixos.wiki/wiki/Overview_of_the_Nix_Language) expression language",
@@ -1435,7 +1478,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Objective C](https://en.wikipedia.org/wiki/Objective-C) programming language",
@@ -1445,7 +1488,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Odin](https://github.com/odin-lang/Odin) programming language",
@@ -1455,7 +1498,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [OpenSCAD](https://openscad.org/) programming language",
@@ -1465,7 +1508,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language)) programming language",
@@ -1475,7 +1518,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Perl](https://perl.org) programming language",
@@ -1485,7 +1528,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [PHP](https://php.net) programming language",
@@ -1495,7 +1538,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [Pico-8](https://www.lexaloffle.com/pico-8.php) cartridge files",
@@ -1505,9 +1548,12 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
+      "dependencies": {
+        "language_sh": {}
+      },
       "description": "Syntax for [PKGBUILD](https://wiki.archlinux.org/title/PKGBUILD) package description files",
       "id": "language_pkgbuild",
       "mod_version": "3.1",
@@ -1515,7 +1561,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [PO](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html) translation files",
@@ -1525,7 +1571,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [Pony](https://www.ponylang.io/) programming language",
@@ -1545,7 +1591,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the postgresql database access language",
@@ -1555,7 +1601,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Syntax for [R](https://www.r-project.org/) scripting language",
@@ -1566,7 +1612,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [ReScript](https://rescript-lang.org/) programming language",
@@ -1576,7 +1622,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Ring](https://ring-lang.net/) programming language",
@@ -1586,7 +1632,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Rivet](https://github.com/rivet-lang/rivet) programming language",
@@ -1596,7 +1642,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.4.5"
+      "version": "0.4.6"
     },
     {
       "description": "Syntax for the [Ruby](https://www.ruby-lang.org/) programming language",
@@ -1606,7 +1652,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "description": "Syntax for the [Rust](https://rust-lang.org/) programming language",
@@ -1616,7 +1662,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.3"
+      "version": "0.5"
     },
     {
       "description": "Syntax for the [Sass](https://sass-lang.com/) CSS preprocessor",
@@ -1626,7 +1672,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Scala](https://scala-lang.org/) programming language",
@@ -1636,7 +1682,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Swift](https://developer.apple.com/swift/) programming language",
@@ -1646,7 +1692,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for shell scripting language",
@@ -1656,7 +1702,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2.5"
+      "version": "0.2.6"
     },
     {
       "description": "Syntax for ssh & sshd config files",
@@ -1666,7 +1712,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for PLC Structured Text IEC 61131-3 standard.",
@@ -1676,7 +1722,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [Bazel](https://bazel.build/) build tool files.",
@@ -1689,7 +1735,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [Uxntal](https://wiki.xxiivv.com/site/uxntal) assembly language",
@@ -1709,7 +1755,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Umka](https://github.com/vtereshkov/umka-lang) programming language.",
@@ -1719,7 +1765,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Tcl](https://www.tcl.tk/) programming language",
@@ -1729,7 +1775,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [Teal](https://github.com/teal-language/tl) programming language, a typed dialect of Lua.",
@@ -1739,7 +1785,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [LaTeX](https://www.latex-project.org/) typesetting language",
@@ -1749,7 +1795,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for the [TOML](https://toml.io/en/) configuration language",
@@ -1759,7 +1805,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [TypeScript](https://www.typescriptlang.org/) programming language, a typed dialect of JavaScript.",
@@ -1769,7 +1815,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [TSX](https://www.typescriptlang.org/docs/handbook/jsx.html) language",
@@ -1779,7 +1825,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for [Typst](https://typst.app/) markup language",
@@ -1789,7 +1835,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [V](https://vlang.io/) programming language",
@@ -1799,7 +1845,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Syntax for the [Vale](https://vale.dev) programming language",
@@ -1819,7 +1865,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Syntax for [YAML](https://yaml.org/) serialization language",
@@ -1829,7 +1875,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "checksum": "9694b88c585d35ad37cdcd4278839710e9c3c64d8420538862213b56cd032911",
@@ -1850,7 +1896,7 @@
       "tags": [
         "language"
       ],
-      "version": "0.2"
+      "version": "0.3"
     },
     {
       "description": "Automatically inserts indentation and closing bracket/text after newline",
@@ -1870,19 +1916,19 @@
       "description": "Detects and underlines URLs in files, and enables a context menu entry and a hotkey to open them in the default browser.",
       "id": "link_opener",
       "mod_version": "3",
-      "remote": "https://github.com/irisdominguez/pragtical_link-opener_plugin:20760da1fd9f677d87497b48e79a7b4b197bd370",
-      "version": "0.1.4"
+      "remote": "https://github.com/irisdominguez/pragtical_link-opener_plugin:f32b330bae05e293a006ec5492903cbc714a5e5c",
+      "version": "0.1.5"
     },
     {
       "description": "Advanced linter with ErrorLens-like error reporting. Compatible with linters made for `linter` *([screenshot](https://raw.githubusercontent.com/pragtical/lintplus/master/screenshots/1.png))*",
       "id": "lintplus",
       "mod_version": "3.11",
       "name": "lint+",
-      "remote": "https://github.com/pragtical/lintplus:662e824bf953e8cc31d834fe798efb1a09bfdb68",
+      "remote": "https://github.com/pragtical/lintplus:de1e9f015431c6e95ef4f8d0bb3ca85e0f4114e4",
       "replaces": [
         "linter"
       ],
-      "version": "0.8"
+      "version": "0.8.1"
     },
     {
       "description": "Discord rich presence for Lite XL (display file editing in Discord)",
@@ -1902,134 +1948,134 @@
       "description": "Provides code completion (also known as IntelliSense) using the Language Server Protocol",
       "id": "lsp",
       "mod_version": "3.12.3",
-      "remote": "https://github.com/pragtical/lsp:9961ac93ce2cd57415fa4fe331607a9c24df0822",
-      "version": "0.17.3"
+      "remote": "https://github.com/pragtical/lsp:289ee2158c8659c83bfacfbb0b457a7fe510b549",
+      "version": "0.18.1"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Bash with bash-language-server.",
       "id": "lsp_bash",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:8fb287f8680cb2f3b570a9cc12911aff8a62fbce",
-      "version": "5.6.0"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "5.8.1"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for C/C++ with clangd.",
       "id": "lsp_c",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "20.1.8"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "23.1.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for clojure with clojure-lsp.",
       "id": "lsp_clojure",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "2025.06.13"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "2026.10.15"
     },
     {
       "description": "LSP support for CSS, LESS, and SCSS via vscode-css-languageserver.",
       "id": "lsp_css",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "1.122.1"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "1.144.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for D with serve_d.",
       "id": "lsp_d",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "version": "0.7.6"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Emmet with emmet-language-server.",
       "id": "lsp_emmet",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "2.7.0"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "2.8.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Go with gopls.",
       "id": "lsp_go",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "0.19.1"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "0.24.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Haxe with haxe-language-server.",
       "id": "lsp_haxe",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "version": "2.34.2"
     },
     {
       "description": "LSP support for HTML via vscode-html-languageserver.",
       "id": "lsp_html",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "1.122.1"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "1.144.0"
     },
     {
       "description": "LSP support for JSON via vscode-json-languageserver with [SchemaStore integration](https://github.com/pragtical/lsp-servers/tree/latest/patches/vscode-json-languageserver).",
       "id": "lsp_json",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "1.122.1"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "1.144.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Lua with lua-language-server (sumneko).",
       "id": "lsp_lua",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:e1090654b869d9b54d6a8dc529cffdc1ca085a42",
-      "version": "3.18.2"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "3.19.2"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Java with jdtls.",
       "id": "lsp_java",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "1.49.0"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "1.63.0"
     },
     {
       "description": "LSP support for PHP via Intelephense.",
       "id": "lsp_php",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:2630d42915a08cdf2d3afaf78e2152fe73d7edc2",
-      "version": "1.18.4"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "1.18.5"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion and linting for Python with Pyright and Ruff.",
       "id": "lsp_python",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:7849803fa54a2674521ac0dbac4d160f25e6d674",
-      "version": "20260603"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "20261101"
     },
     {
       "description": "Automatic configuration/binary download for LSP linting for Javascript with quick-lint-js.",
       "id": "lsp_quicklintjs",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "version": "3.2.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Rust with rust-analyzer.",
       "id": "lsp_rust",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "20250804"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "20261026"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for TeX with texlab.",
       "id": "lsp_tex",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "5.23.1"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "5.26.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Typescript and Javascript with typescript-language-server.",
       "id": "lsp_typescript",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "5.3.0"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "6.0.2"
     },
     {
       "description": "Adds LSP snippets support to the snippets plugin",
@@ -2042,15 +2088,15 @@
       "description": "LSP support for YAML via yaml-language-server.",
       "id": "lsp_yaml",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "1.23.0"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "2.0.0"
     },
     {
       "description": "Automatic configuration/binary download for LSP completion for Zig via zls.",
       "id": "lsp_zig",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
-      "version": "0.16.0"
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
+      "version": "0.17.0"
     },
     {
       "description": "Remaps mac modkeys `command/option` to `ctrl/alt`",
@@ -2067,11 +2113,26 @@
       "version": "0.1.2"
     },
     {
+      "description": "Matrix digital rain in an editor tab or fullscreen, with a configurable idle screensaver.",
+      "id": "matrix",
+      "mod_version": "3",
+      "path": "plugins/matrix.lua",
+      "version": "0.1.2"
+    },
+    {
+      "description": "Local audio and video playback with playlists, artwork, visualizations and fullscreen through libmpv.",
+      "id": "mediaplayer",
+      "mod_version": "3.14.0",
+      "name": "Media Player",
+      "remote": "https://github.com/pragtical/mediaplayer.git:8c9130f1393963eb7ad8a6c7ff88e61c505f7e91",
+      "version": "0.3.0"
+    },
+    {
       "description": "Show memory usage in the status view",
       "id": "memoryusage",
       "mod_version": "3",
       "path": "plugins/memoryusage.lua",
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "description": "Shows a minimap on the right-hand side of the docview. Taken from [@andsve](https://github.com/andsve/lite-plugins/tree/minimap-plugin), and improved upon.",
@@ -2081,20 +2142,20 @@
       "version": "0.3.0"
     },
     {
-      "description": "Fully customizable modal editing for Lite XL",
+      "description": "Modal editing support for Pragtical",
       "id": "modal",
       "mod_version": "3",
       "name": "modal",
-      "remote": "https://codeberg.org/Mandarancio/lite-modal:cba946509cde63ce97cb80d756219ba335c205b8",
+      "remote": "https://github.com/pragtical/modal:af6cbcd82f57d553c116dbcac8c27f320fefa85e",
       "type": "plugin",
-      "version": "0.4.0"
+      "version": "1.0"
     },
     {
       "description": "Adds a motion-trail to the caret *([gif](https://user-images.githubusercontent.com/3920290/83256814-085ccb00-a1ab-11ea-9e35-e6633cbed1a9.gif))*",
       "id": "motiontrail",
-      "mod_version": "3.1",
+      "mod_version": "3.11",
       "path": "plugins/motiontrail.lua",
-      "version": "0.4.1"
+      "version": "0.4.2"
     },
     {
       "description": "Allows moving back and forward between document positions, reducing the amount of scrolling",
@@ -2118,9 +2179,9 @@
       "description": "Official NodeJs builds.",
       "id": "nodejs",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/lsp-servers.git:65656fa9bee94136195756df2acbec7e23176d4d",
+      "remote": "https://github.com/pragtical/lsp-servers.git:edbc8cb7586139c335155f9ab4ce371f7a140c37",
       "type": "library",
-      "version": "22.18.0"
+      "version": "22.23.4"
     },
     {
       "dependencies": {
@@ -2140,6 +2201,13 @@
       "version": "0.1"
     },
     {
+      "description": "VS Code-style occurrences highlight and scrollbar track indicators",
+      "id": "occurrences_highlight",
+      "mod_version": "3",
+      "path": "plugins/occurrences_highlight.lua",
+      "version": "1.0"
+    },
+    {
       "description": "Change the opaqueness/transparency of `pragtical` using shift+alt+mousewheel or a command.",
       "id": "opacity",
       "mod_version": "3",
@@ -2151,7 +2219,7 @@
       "id": "open_ext",
       "mod_version": "3",
       "path": "plugins/open_ext.lua",
-      "version": "0.2.0"
+      "version": "0.2.2"
     },
     {
       "description": "Opens the parent directory of the current file in the file manager",
@@ -2165,13 +2233,6 @@
       "id": "openselected",
       "mod_version": "3",
       "path": "plugins/openselected.lua",
-      "version": "0.1.1"
-    },
-    {
-      "description": "A plugin manager view for pragtical that provides GUI access to `ppm`",
-      "id": "plugin_manager",
-      "mod_version": "3",
-      "remote": "https://github.com/pragtical/plugin-manager.git:c038e63b64db6dd67b7ea14fb5888d99b0ef2342",
       "version": "0.1.1"
     },
     {
@@ -2190,6 +2251,13 @@
       "version": "0.2"
     },
     {
+      "description": "Add blurry mask on inactive lines",
+      "id": "privacy_glasses",
+      "mod_version": "3.11",
+      "path": "plugins/privacy_glasses.lua",
+      "version": "1.0.0"
+    },
+    {
       "description": "Adds the ability to profile Pragtical.",
       "id": "profiler",
       "mod_version": "3",
@@ -2201,14 +2269,14 @@
       "id": "rainbowparen",
       "mod_version": "3",
       "path": "plugins/rainbowparen.lua",
-      "version": "0.2.3"
+      "version": "0.2.4"
     },
     {
       "description": "Highlight CSV and TSV files in different rainbow colors to make them more readable",
       "id": "rainbow_csv",
       "mod_version": "3",
       "path": "plugins/rainbow_csv.lua",
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     {
       "description": "Saves recently opened files for easy access from command menu.",
@@ -2222,14 +2290,14 @@
       "id": "regexreplacepreview",
       "mod_version": "3",
       "path": "plugins/regexreplacepreview.lua",
-      "version": "0.2"
+      "version": "0.2.1"
     },
     {
       "description": "Keep a list of recently closed tabs, and restore the tab in order on ctrl+shift+t.",
       "id": "restoretabs",
       "mod_version": "3",
       "path": "plugins/restoretabs.lua",
-      "version": "0.1"
+      "version": "0.2"
     },
     {
       "description": "Displays current scale (zoom) in status view (depends on scale plugin)",
@@ -2241,10 +2309,10 @@
     {
       "description": "Extensible source control management plugin with git and fossil backends.",
       "id": "scm",
-      "mod_version": "3.11",
+      "mod_version": "3.14.0",
       "name": "Source Control Management",
-      "remote": "https://github.com/pragtical/scm:178890db139954744f6bc699f77ac0e1ecfd0794",
-      "version": "0.8.0"
+      "remote": "https://github.com/pragtical/scm:e92b037986e83f08b528023cb4c642fcf10ddffb",
+      "version": "0.10.0"
     },
     {
       "description": "Select a color theme, like VScode, Sublime Text.(plugin saves changes)",
@@ -2265,7 +2333,7 @@
       "id": "smallclock",
       "mod_version": "3",
       "path": "plugins/smallclock.lua",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Opens the selected filename or path in project. Useful to open imports.",
@@ -2279,7 +2347,14 @@
       "id": "smoothcaret",
       "mod_version": "3.11",
       "path": "plugins/smoothcaret.lua",
-      "version": "0.5"
+      "version": "0.5.1"
+    },
+    {
+      "description": "Play Snake in an editor tab with wrapping or solid walls and persistent high scores.",
+      "id": "snake",
+      "mod_version": "3.8",
+      "path": "games/snake.lua",
+      "version": "0.2"
     },
     {
       "description": "Provides code snippets support",
@@ -2289,11 +2364,11 @@
       "version": "1.1"
     },
     {
-      "description": "Sorts selected lines alphabetically",
+      "description": "Sort selected lines",
       "id": "sort",
       "mod_version": "3",
       "path": "plugins/sort.lua",
-      "version": "0.2"
+      "version": "0.4.0"
     },
     {
       "description": "Sort selected CSS properties alphabetically or using the concentric model. *([demo](https://raw.githubusercontent.com/felixsanz/lite-xl-sortcss/master/demo.gif))*",
@@ -2307,14 +2382,14 @@
       "id": "spellcheck",
       "mod_version": "3.11",
       "path": "plugins/spellcheck.lua",
-      "version": "0.5.0"
+      "version": "0.5.2"
     },
     {
       "description": "Displays the current date and time in the corner of the status view",
       "id": "statusclock",
       "mod_version": "3",
       "path": "plugins/statusclock.lua",
-      "version": "0.2"
+      "version": "0.2.1"
     },
     {
       "description": "Keep track of the current scope at the top of the view (*[video](https://user-images.githubusercontent.com/2798487/222133911-e467a583-596c-47ab-8e65-eefc7b5c9112.mp4)*)",
@@ -2322,7 +2397,7 @@
       "mod_version": "3.11",
       "name": "Sticky Scroll",
       "path": "plugins/sticky_scroll.lua",
-      "version": "2.0"
+      "version": "2.1"
     },
     {
       "description": "Save files that require root permissions. Needs `pkexec`.",
@@ -2357,8 +2432,8 @@
       "description": "An integrated terminal for pragtical.",
       "id": "terminal",
       "mod_version": "3",
-      "remote": "https://github.com/pragtical/terminal.git:master",
-      "version": "1.094"
+      "remote": "https://github.com/pragtical/terminal.git:0e31dc6cce191f4b933a7af62e0423fd95b0c249",
+      "version": "2.0"
     },
     {
       "description": "Allows you to play tetris directly in the editor.",
@@ -2395,33 +2470,47 @@
       "version": "0.1"
     },
     {
+      "description": "Read books in status bar",
+      "id": "thief_book",
+      "mod_version": "3.1",
+      "path": "plugins/thief_book.lua",
+      "version": "1.0.0"
+    },
+    {
       "description": "Titleizes selected string (`hello world` => `Hello World`)",
       "id": "titleize",
       "mod_version": "3",
       "path": "plugins/titleize.lua",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Todo tree viewer for annotations in code like `TODO`, `BUG`, `FIX`, `IMPROVEMENT`",
       "id": "todotreeview",
       "mod_version": "3.1",
       "path": "plugins/todotreeview.lua",
-      "version": "0.4.0"
+      "version": "0.4.3"
     },
     {
       "description": "Toggles symbols between `snake_case` and `camelCase`",
       "id": "togglesnakecamel",
       "mod_version": "3",
       "path": "plugins/togglesnakecamel.lua",
-      "version": "0.1"
+      "version": "0.1.1"
+    },
+    {
+      "description": "Swaps characters around the cursor",
+      "id": "transpose",
+      "mod_version": "3",
+      "path": "plugins/transpose.lua",
+      "version": "1.0.0"
     },
     {
       "description": "Tree-sitter syntax highlighting through a direct LuaJIT FFI wrapper around the Tree-sitter runtime.",
       "id": "treesitter",
       "mod_version": "3",
       "name": "Treesitter",
-      "remote": "https://github.com/pragtical/treesitter:1aed7fbdf6d6f0ca2013fb21650d9fb9636e5e41",
-      "version": "0.6.2"
+      "remote": "https://github.com/pragtical/treesitter:340847628d442ed470273e392d7366c31b068ca8",
+      "version": "0.6.3"
     },
     {
       "description": "Extend Pragtical's treeview menu *([screenshot](https://raw.githubusercontent.com/juliardi/pragtical-treeview-extender/main/screenshot.png))*",
@@ -2434,11 +2523,24 @@
       "version": "1.2.0"
     },
     {
+      "description": "Terminal rendering backend (Text-Based UI) for Pragtical Code Editor..",
+      "id": "tui",
+      "mod_version": "3.14.0",
+      "name": "Terminal UI",
+      "remote": "https://github.com/pragtical/tui:7939ae50b2206c153cc627972a637b907be01e9b",
+      "tags": [
+        "terminal",
+        "tui",
+        "text user interface"
+      ],
+      "version": "0.1.1"
+    },
+    {
       "description": "Displays your current typing speed in characters and words per minute in the status bar",
       "id": "typingspeed",
       "mod_version": "3",
       "path": "plugins/typingspeed.lua",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "description": "Allows scrolling outside the bounds of a document",
@@ -2448,28 +2550,26 @@
       "version": "0.1"
     },
     {
-      "dependencies": {
-        "jsonmod": {}
-      },
       "description": "Automatically checks for updates and notifies you",
       "id": "updatechecker",
-      "mod_version": "3",
+      "mod_version": "3.10",
       "path": "plugins/updatechecker.lua",
-      "version": "0.1.2"
-    },
-    {
-      "description": "VI(vim?) bindings with a hint of DOOM Emacs, for pragtical",
-      "id": "vibe",
-      "mod_version": "3",
-      "remote": "https://github.com/pragtical/vibe:5517e374f8e4083a8a30b69ccd45fb8773542cdf",
-      "version": "0.1.1"
+      "version": "0.1.3"
     },
     {
       "description": "Audio visualizer for Pragtical using cava",
       "id": "visu",
       "mod_version": "3",
       "path": "plugins/visu.lua",
-      "version": "0.2.8"
+      "version": "0.2.10"
+    },
+    {
+      "description": "CEF browser tabs rendered inside Pragtical with native input and navigation.",
+      "id": "webbrowser",
+      "mod_version": "3.14.0",
+      "name": "Web Browser",
+      "remote": "https://github.com/pragtical/webbrowser.git:495e7445612086b1d9c8db016a7333eacb5a8a82",
+      "version": "0.2.0"
     },
     {
       "description": "Adds in a word count to the statusview.",
@@ -2477,14 +2577,6 @@
       "mod_version": "3",
       "path": "plugins/wordcount.lua",
       "version": "0.1.1"
-    },
-    {
-      "description": "A simple library that provides a web client to fetch, and submit data via HTTP requests.",
-      "id": "www",
-      "mod_version": "3",
-      "remote": "https://github.com/adamharrison/lite-xl-www.git:aecc866c33b0a954fbd41a5de2842bb97f4ac45e",
-      "type": "library",
-      "version": "0.1"
     },
     {
       "description": "`pywal` integration with Lite XL.",
@@ -2498,78 +2590,244 @@
       "version": "1.1"
     },
     {
-      "description": "A metapackage that provides the minimum functionalities for Lite XL to run as a minimal IDE.",
+      "description": "A metapackage that provides the minimum functionalities for Pragtical to run as a minimal IDE.",
       "id": "ide",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:6edabe0f6e14cdc627a696f0d91f523290005ed0",
-      "version": "0.2"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.3.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for C/C++.",
+      "description": "A metapackage providing Pragtical language tools for Bash.",
+      "id": "ide_bash",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage that turns Pragtical into an IDE for C/C++.",
       "id": "ide_c",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.15.0",
+      "remote": "https://github.com/pragtical/ide.git:299e914e979b14b5eba144c5278c90de7425140e",
+      "version": "0.2.0"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Java.",
+      "description": "A metapackage providing Pragtical language tools for Clojure.",
+      "id": "ide_clojure",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage providing Pragtical language tools for CSS, LESS and SCSS.",
+      "id": "ide_css",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage providing Pragtical language tools for D.",
+      "id": "ide_d",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage providing Pragtical language tools for Go.",
+      "id": "ide_go",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage providing Pragtical language tools for Haxe.",
+      "id": "ide_haxe",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage providing Pragtical language tools for HTML.",
+      "id": "ide_html",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage that turns Pragtical into an IDE for Java.",
       "id": "ide_java",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Javascript.",
+      "description": "A metapackage that turns Pragtical into an IDE for Javascript.",
       "id": "ide_javascript",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Lua.",
+      "description": "A metapackage providing Pragtical language tools for JSON.",
+      "id": "ide_json",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage that turns Pragtical into an IDE for Lua.",
       "id": "ide_lua",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Python.",
+      "description": "A metapackage providing Pragtical language tools for PHP.",
+      "id": "ide_php",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage that turns Pragtical into an IDE for Python.",
       "id": "ide_python",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Rust.",
+      "description": "A metapackage that turns Pragtical into an IDE for Rust.",
       "id": "ide_rust",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for TeX.",
+      "description": "A metapackage that turns Pragtical into an IDE for TeX.",
       "id": "ide_tex",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Typescript.",
+      "description": "A metapackage that turns Pragtical into an IDE for Typescript.",
       "id": "ide_typescript",
-      "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
     },
     {
-      "description": "A metapackage that turns Lite XL into an IDE for Zig.",
+      "description": "A metapackage providing Pragtical language tools for web development with HTML, CSS, JavaScript, TypeScript, JSON and Emmet.",
+      "id": "ide_web",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage providing Pragtical language tools for YAML.",
+      "id": "ide_yaml",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.0"
+    },
+    {
+      "description": "A metapackage that turns Pragtical into an IDE for Zig.",
       "id": "ide_zig",
+      "mod_version": "3.12.3",
+      "remote": "https://github.com/pragtical/ide.git:61efc5fb30451f3b5439036f55daa6e4790a57c7",
+      "version": "0.1.1"
+    },
+    {
+      "description": "Touhou Fumo companions for Pragtical, with animated characters, click reactions, crazy spin and editor pets.",
+      "extra": {
+        "author": "schermaiolo",
+        "license": "MIT"
+      },
+      "id": "touhou_fumo_companion",
       "mod_version": "3",
-      "remote": "https://github.com/lite-xl/lite-xl-ide.git:3bb229a5b7ed7028c40bba831b0dd77b06c3e262",
-      "version": "0.1"
+      "name": "Touhou Fumo Companion",
+      "path": "editors/pragtical",
+      "remote": "https://github.com/schermaiolo/touhou-fumo-companion.git:516ab2828bc5712aa1a4996bd35d959b893ffe44",
+      "tags": [
+        "touhou",
+        "fumo",
+        "companion",
+        "animation",
+        "fun"
+      ],
+      "version": "1.0.0"
+    },
+    {
+      "description": "JetBrains 2023+ Dark SVG icons, floating rounded islands UI, pill tabs, and Windows 11 transparency/DWM blur ported from Flying-Island-dark-for-VS-code.",
+      "extra": {
+        "author": "TongshiWang",
+        "follow_branch": "main",
+        "license": "MIT"
+      },
+      "id": "flying_island",
+      "mod_version": "3",
+      "name": "Flying Island",
+      "remote": "https://github.com/TongshiWang/pragtical-flying-island:0d8c07a61813d3ebdc17fcb2c9c0fb6f0009fe33",
+      "tags": [
+        "ui",
+        "theme",
+        "icons",
+        "svg",
+        "transparency",
+        "jetbrains"
+      ],
+      "version": "1.2.0"
+    },
+    {
+      "description": "Simplified Chinese (zh-CN) UI localization for Pragtical covering menus, settings, dialogs, status bar, and Plugin Manager.",
+      "extra": {
+        "author": "TongshiWang",
+        "follow_branch": "main",
+        "license": "MIT"
+      },
+      "id": "locale_zh_cn",
+      "mod_version": "3",
+      "name": "Simplified Chinese Localization",
+      "remote": "https://github.com/TongshiWang/pragtical-locale-zh-cn:90efae4d77793915c843407f3f8fb0d2dfb9cca6",
+      "tags": [
+        "locale",
+        "i18n",
+        "chinese",
+        "zh-cn",
+        "ui"
+      ],
+      "version": "1.0.3"
+    },
+    {
+      "description": "Dual-mode Office & PDF viewer for Pragtical supporting Word/Text (.docx/.doc/.docm/.dot/.dotx/.dotm/.rtf/.odt/.wps/.wpt), Presentations (.pptx/.ppt/.ppsx/.pps/.odp), and PDF (.pdf): fast pure-Lua Reading Mode + Exact Layout Mode (Word/PowerPoint/WPS/LibreOffice -> WinRT HiDPI pages), with anchor & slide scroll sync and Canvas LRU budget control.",
+      "extra": {
+        "author": "TongshiWang",
+        "follow_branch": "main",
+        "license": "MIT"
+      },
+      "id": "doclens",
+      "mod_version": "3",
+      "name": "DocLens",
+      "remote": "https://github.com/TongshiWang/pragtical-doclens:d58b87e95d8a1dda6ba09f13c247a08d38363749",
+      "tags": [
+        "docx",
+        "doc",
+        "rtf",
+        "odt",
+        "pptx",
+        "ppt",
+        "odp",
+        "pdf",
+        "word",
+        "powerpoint",
+        "viewer",
+        "reader",
+        "preview"
+      ],
+      "version": "1.2.1"
     }
   ],
   "remotes": [
     "https://github.com/pragtical/lsp-servers:latest",
-    "https://github.com/lite-xl/lite-xl-ide:latest"
+    "https://github.com/pragtical/ide:master"
   ]
 }
